@@ -1,0 +1,5 @@
+pyautogui
+pyperclip
+pywin32
+Pillow
+PyGetWindow
