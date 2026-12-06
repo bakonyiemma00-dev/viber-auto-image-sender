@@ -13,11 +13,11 @@ A lightweight Python automation script that monitors a local folder (such as a O
    ```bash
    pip install -r requirements.txt
    ```
-2. Open `main.py` and configure your variables at the top of the file:
+2. Open `Main.py` and configure your variables at the top of the file:
    - `FOLDER`: Full path to the folder you want to monitor.
    - `NAME`: Exact name of the Viber contact or group.
    - Update the search result click coordinates (`pyautogui.click(223, 392)`) to match your screen resolution if needed.
 3. Make sure the **Viber Desktop** app is running, then start the script:
    ```bash
-   python main.py
+   python Main.py
    ```
